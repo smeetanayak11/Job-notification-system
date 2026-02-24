@@ -1,0 +1,11 @@
+/**
+ * Job Notification App — Design System
+ * Import this single file to use the full design system.
+ * Order: tokens → base → layout → components → errors/empty
+ */
+
+@import "tokens.css";
+@import "base.css";
+@import "layout.css";
+@import "components.css";
+@import "errors-empty.css";

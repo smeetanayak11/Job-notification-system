@@ -1,0 +1,80 @@
+/**
+ * Job Notification App — Design System Tokens
+ * Premium B2C. Calm, intentional, coherent.
+ * No gradients, glassmorphism, neon, or animation noise.
+ */
+
+:root {
+  /* ─── Primary Color System (max 4 in use) ─── */
+  --color-bg: #F7F6F3;           /* Off-white background */
+  --color-text: #111111;         /* Primary text */
+  --color-accent: #8B0000;       /* Deep red accent */
+  --color-success: #3D5C4A;      /* Muted green */
+  --color-warning: #7A6B2E;      /* Muted amber */
+
+  /* ─── Semantic Color Tokens ─── */
+  --color-border: #E5E3DF;       /* Subtle borders */
+  --color-border-light: #F0EFEC; /* Very light border */
+  --color-border-focus: #8B0000; /* Focus state (accent) */
+  --color-text-muted: #4A4845;   /* Secondary text */
+  --color-text-disabled: #9A9693;/* Disabled text */
+  
+  /* ─── State Colors ─── */
+  --color-error-bg: #F5EDED;     /* Error background */
+  --color-error-text: #5C2A2A;   /* Error text */
+  --color-empty-bg: #F0EFEC;     /* Empty state background */
+  --color-disabled-bg: #F0EFEC;  /* Disabled surface */
+  --color-hover-bg: #E8E6E1;     /* Hover effect on backgrounds */
+
+  /* ─── Typography ─── */
+  --font-serif: "Source Serif 4", Georgia, "Times New Roman", serif;
+  --font-sans: "Source Sans 3", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+  /* Heading scale — serif, confident, generous spacing */
+  --text-heading-xl: 2.25rem;    /* Page headings */
+  --text-heading-lg: 1.75rem;    /* Section headers */
+  --text-heading-md: 1.375rem;   /* Card titles, subsections */
+  --text-heading-sm: 1.125rem;   /* Form labels, list headers */
+  
+  /* Body text scale — clean, readable */
+  --text-body: 1rem;             /* Default body (16–18px recommendation) */
+  --text-body-lg: 1.125rem;      /* Emphasized body text */
+  --text-small: 0.875rem;        /* Secondary text, metadata */
+  --text-caption: 0.8125rem;     /* Small labels, timestamps */
+
+  /* Line heights — relaxed for readability */
+  --line-height-tight: 1.35;     /* Headings */
+  --line-height-body: 1.6;       /* Paragraph, normal text */
+  --line-height-relaxed: 1.8;    /* Emphasized, accessible text */
+
+  /* Text constraints */
+  --max-width-text: 720px;       /* Paragraph max-width */
+  --max-width-content: 1200px;   /* Content container max-width */
+
+  /* ─── Spacing Scale (8px base, strict adherence) ─── */
+  --space-1: 8px;   /* Micro spacing: gaps, small padding */
+  --space-2: 16px;  /* Main rhythm: standard padding, margins */
+  --space-3: 24px;  /* Element spacing: section padding */
+  --space-4: 40px;  /* Large spacing: major sections */
+  --space-5: 64px;  /* Breathing room: page margins, hero sections */
+
+  /* ─── Interaction & Animation ─── */
+  --transition-duration: 180ms;  /* Standard transition */
+  --transition-ease: ease-in-out;/* Smooth, controlled timing */
+  /* No bounce, no parallax — calm and intentional */
+
+  /* ─── Border Radius ─── */
+  --radius: 6px;    /* Consistent roundness across all components */
+
+  /* ─── Layout Proportions ─── */
+  --workspace-width: 70%;        /* Main content area */
+  --panel-width: 30%;            /* Secondary panel (explanation, actions) */
+  --topbar-height: 56px;         /* Fixed header height */
+  --context-header-min-height: 120px; /* Context area min height */
+  --footer-min-height: 80px;     /* Proof footer min height */
+
+  /* ─── Shadows (minimal, subtle) ─── */
+  /* No drop shadows. Borders and spacing handle depth. */
+  --shadow-subtle: 0 1px 2px rgba(0, 0, 0, 0.05);
+  /* Use sparingly for focus states only */
+}

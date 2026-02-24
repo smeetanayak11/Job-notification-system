@@ -1,0 +1,226 @@
+/**
+ * Error and Empty States
+ * 
+ * PRINCIPLES:
+ * - Errors must clearly explain what went wrong and how to fix it
+ * - Never blame the user
+ * - Empty states must guide the next action
+ * - Never leave screens blank
+ */
+
+/* ═══════════════════════════════════════════════════════════════ */
+/* ERROR STATE                                                    */
+/* ═══════════════════════════════════════════════════════════════ */
+
+/**
+ * .error-state: An error container explaining what went wrong.
+ * Appears inline in forms or workspace areas.
+ */
+
+.error-state {
+  padding: var(--space-3);
+  background: var(--color-error-bg);
+  border: 1px solid rgba(92, 42, 42, 0.25);
+  border-radius: var(--radius);
+  margin-bottom: var(--space-2);
+}
+
+.error-state__title {
+  font-family: var(--font-sans);
+  font-size: var(--text-body);
+  font-weight: 600;
+  color: var(--color-error-text);
+  margin: 0 0 var(--space-1);
+  letter-spacing: 0.01em;
+}
+
+.error-state__message {
+  font-size: var(--text-body);
+  line-height: var(--line-height-body);
+  color: var(--color-error-text);
+  margin: 0 0 var(--space-2);
+}
+
+.error-state__action {
+  font-size: var(--text-small);
+  color: var(--color-error-text);
+  margin: 0;
+  line-height: var(--line-height-body);
+}
+
+.error-state__action a {
+  color: var(--color-accent);
+  font-weight: 500;
+  text-decoration: underline;
+}
+
+.error-state__action a:hover {
+  text-decoration: none;
+}
+
+/* Input-level error (validation error on a field) */
+.input-group--error .input,
+.input-group--error .textarea,
+.input-group--error .select {
+  border-color: var(--color-error-text);
+}
+
+.input-group--error .input:focus,
+.input-group--error .textarea:focus,
+.input-group--error .select:focus {
+  border-color: var(--color-error-text);
+  box-shadow: 0 0 0 1px var(--color-error-text);
+}
+
+.input-error {
+  display: block;
+  font-size: var(--text-small);
+  color: var(--color-error-text);
+  margin-top: var(--space-1);
+  line-height: var(--line-height-body);
+}
+
+/* ═══════════════════════════════════════════════════════════════ */
+/* EMPTY STATE                                                    */
+/* ═══════════════════════════════════════════════════════════════ */
+
+/**
+ * .empty-state: When there's no data. Guide the user to next action.
+ * Never a blank screen. Always helpful.
+ */
+
+.empty-state {
+  padding: var(--space-4) var(--space-3);
+  background: var(--color-empty-bg);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  text-align: center;
+  max-width: var(--max-width-text);
+  margin: 0 auto;
+}
+
+.empty-state__icon {
+  font-size: 2rem;
+  line-height: 1;
+  color: var(--color-text-muted);
+  margin-bottom: var(--space-2);
+  display: block;
+}
+
+.empty-state__title {
+  font-family: var(--font-serif);
+  font-size: var(--text-heading-md);
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  line-height: var(--line-height-tight);
+  color: var(--color-text);
+  margin: 0 0 var(--space-1);
+}
+
+.empty-state__message {
+  font-size: var(--text-body);
+  line-height: var(--line-height-relaxed);
+  color: var(--color-text-muted);
+  margin: 0 0 var(--space-3);
+}
+
+.empty-state__action {
+  margin-top: var(--space-2);
+}
+
+/* ═══════════════════════════════════════════════════════════════ */
+/* SUCCESS STATE                                                  */
+/* ═══════════════════════════════════════════════════════════════ */
+
+/**
+ * Confirmation that an action succeeded.
+ */
+
+.success-state {
+  padding: var(--space-3);
+  background: rgba(61, 92, 74, 0.08);
+  border: 1px solid rgba(61, 92, 74, 0.25);
+  border-radius: var(--radius);
+  margin-bottom: var(--space-2);
+}
+
+.success-state__title {
+  font-family: var(--font-sans);
+  font-size: var(--text-body);
+  font-weight: 600;
+  color: var(--color-success);
+  margin: 0 0 var(--space-1);
+}
+
+.success-state__message {
+  font-size: var(--text-body);
+  color: var(--color-success);
+  margin: 0;
+  line-height: var(--line-height-body);
+}
+
+/* ═══════════════════════════════════════════════════════════════ */
+/* WARNING STATE                                                  */
+/* ═══════════════════════════════════════════════════════════════ */
+
+/**
+ * Alert about something that needs attention but isn't blocking.
+ */
+
+.warning-state {
+  padding: var(--space-3);
+  background: rgba(122, 107, 46, 0.08);
+  border: 1px solid rgba(122, 107, 46, 0.25);
+  border-radius: var(--radius);
+  margin-bottom: var(--space-2);
+}
+
+.warning-state__title {
+  font-family: var(--font-sans);
+  font-size: var(--text-body);
+  font-weight: 600;
+  color: var(--color-warning);
+  margin: 0 0 var(--space-1);
+}
+
+.warning-state__message {
+  font-size: var(--text-body);
+  color: var(--color-warning);
+  margin: 0;
+  line-height: var(--line-height-body);
+}
+
+/* ═══════════════════════════════════════════════════════════════ */
+/* LOADING STATE                                                  */
+/* ═══════════════════════════════════════════════════════════════ */
+
+/**
+ * Spinner and loading indicators.
+ */
+
+.loading-state {
+  padding: var(--space-4);
+  text-align: center;
+  color: var(--color-text-muted);
+}
+
+.spinner {
+  display: inline-block;
+  width: 2rem;
+  height: 2rem;
+  border: 2px solid var(--color-border);
+  border-top-color: var(--color-accent);
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+  margin-bottom: var(--space-2);
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+.loading-state__text {
+  font-size: var(--text-body);
+  color: var(--color-text-muted);
+  margin-top: var(--space-1);
+}

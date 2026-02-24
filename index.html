@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Job Notification App</title>
+  <link rel="stylesheet" href="css/design-system.css" />
+</head>
+<body>
+  <div class="app-root">
+    <!-- Top Bar -->
+    <header class="top-bar">
+      <span class="top-bar__brand">Job Notification App</span>
+      <span class="top-bar__progress">Step 1 / 4</span>
+      <span class="badge badge--in-progress top-bar__status">In Progress</span>
+    </header>
+
+    <!-- Context Header -->
+    <section class="context-header">
+      <h1>Set up your job alerts</h1>
+      <p class="subtext">Choose your preferences so we can notify you when matching roles appear.</p>
+    </section>
+
+    <!-- Main: Workspace + Panel -->
+    <main class="main-content">
+      <div class="primary-workspace">
+        <div class="card">
+          <h3 class="card__title">Workspace area</h3>
+          <p class="card__body">Primary content goes here. Clean cards, predictable components, subtle borders.</p>
+        </div>
+        <div class="card">
+          <h3 class="card__title">Another section</h3>
+          <p class="card__body">No crowding. No heavy shadows. Intentional spacing only.</p>
+        </div>
+      </div>
+
+      <aside class="secondary-panel">
+        <div class="step-explanation">
+          <h3 class="step-explanation__title">What this step does</h3>
+          <p class="step-explanation__body">This panel holds step explanation and copyable prompts. Buttons stay consistent.</p>
+        </div>
+        <div class="prompt-box">
+          <pre class="prompt-box__content">Sample copyable prompt or code snippet.</pre>
+          <div class="prompt-box__copy">
+            <button type="button" class="btn btn--secondary btn--small">Copy</button>
+          </div>
+        </div>
+        <div style="margin-top: var(--space-3);">
+          <button type="button" class="btn btn--primary">Primary action</button>
+          <button type="button" class="btn btn--secondary" style="margin-left: var(--space-1);">Secondary</button>
+        </div>
+      </aside>
+    </main>
+
+    <!-- Proof Footer -->
+    <footer class="proof-footer">
+      <ul class="proof-footer__list">
+        <li class="proof-footer__item">
+          <input type="checkbox" id="proof-ui" />
+          <label class="proof-footer__label" for="proof-ui">UI Built</label>
+        </li>
+        <li class="proof-footer__item">
+          <input type="checkbox" id="proof-logic" />
+          <label class="proof-footer__label" for="proof-logic">Logic Working</label>
+        </li>
+        <li class="proof-footer__item">
+          <input type="checkbox" id="proof-test" />
+          <label class="proof-footer__label" for="proof-test">Test Passed</label>
+        </li>
+        <li class="proof-footer__item">
+          <input type="checkbox" id="proof-deployed" />
+          <label class="proof-footer__label" for="proof-deployed">Deployed</label>
+        </li>
+      </ul>
+    </footer>
+  </div>
+</body>
+</html>
